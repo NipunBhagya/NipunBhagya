@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Nipun+Bhagya+%F0%9F%91%8B;Mobile+%26+Cross-Platform+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Nipun+Bhagya+%F0%9F%91%8B;Associate+Software+Engineer+(Mobile)" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
+  <a href="https://myportfolio-nipunb.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/nipun-bhagya-041379259" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/PVBNipun?t=2MwL1cT5-qXbX8waVPPWFw&s=09" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="http://nipunbportfolio.kesug.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=NipunBhagya&style=for-the-badge&color=38BDF8&label=Profile+Views" alt="Profile Views" />
 </p>
@@ -25,6 +25,7 @@
 
 I'm a **Mobile Application Developer** specializing in native **Android** (Kotlin, Java), **iOS** (Swift, UIKit, SwiftUI), and **cross-platform** engineering (**Flutter**, **Kotlin/Compose Multiplatform**, **React Native**), alongside full-stack web apps with **React & Next.js**.
 
+- 🌐 **Portfolio:** [myportfolio-nipunb.vercel.app](https://myportfolio-nipunb.vercel.app)
 - 🏢 **Enterprise / Organization Engineering:** Building and maintaining production fintech mobile apps (**Swift / iOS**, **Kotlin & Java / Android**, **Flutter Add-to-App**, **Huawei HMS**, **Deep Linking**, and **Play Integrity security**) inside private organization repositories.
 - 🔬 **AI Research:** Developing **Paddy-VLM**, an offline edge-quantized Vision-Language Model mobile app for agricultural diagnostics.
 - 🌱 **Currently Exploring:** **Compose Multiplatform (CMP)**, **Next.js**, **Edge AI**, and **AI-assisted MCP dev workflows**.
@@ -99,7 +100,7 @@ I'm a **Mobile Application Developer** specializing in native **Android** (Kotli
 
 ---
 
-### 📊 GitHub Analytics (Includes Private & Org Activity)
+### 📊 GitHub Analytics
 
 <p align="center">
   <img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
